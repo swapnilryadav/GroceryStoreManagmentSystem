@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        tools:ignore="ExtraText">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/TextAppearance.AppCompat.Headline"
+            android:textColor="@color/black"
+            android:text="Order To"
+        android:textAllCaps="true"
+        android:textAlignment="center"
+        android:textStyle="bold"
+            tools:ignore="HardcodedText" />
+        <!--shop name-->
+        <TextView
+            android:id="@+id/shopNameTv"
+            android:layout_width="match_parent"
+            android:layout_height="119dp"
+            android:text="Order To"
+            android:textAlignment="center"
+            android:textAllCaps="true"
+            android:textColor="@color/black"
+            android:textStyle="bold" />
+        <View
+
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/Gray00"/>
+
+        <LinearLayout
+            android:id="@+id/cartItemsRv"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:padding="5dp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:listitem="@layout/row_cartitem" />
+
+        <TextView
+            android:id="@+id/aprioriResultsTv"
+            android:layout_width="match_parent"
+            android:layout_height="36dp"
+            android:padding="9dp"
+            android:text="Recommended Products:"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            />
+        <!-- Product 1 -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+        <LinearLayout
+            android:id="@+id/product1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_weight="1"
+            android:padding="5dp"
+            android:layout_marginRight="40dp"
+            android:background="@drawable/shape_rect02">
+
+            <ImageView
+                android:id="@+id/image1"
+                tools:ignore="MissingPrefix"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/egg">
+">
+            </ImageView>
+
+
+
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Product 1"
+                android:textColor="@color/black"
+                android:textAlignment="center"/>
+            <Button
+                android:id="@+id/addBtn1"
+                style="@style/Widget.AppCompat.Button.Colored"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/promoDescriptionTv"
+                android:text="Add"
+                android:textColor="@color/white"/>
+        </LinearLayout>
+
+        <!-- Product 2 -->
+        <LinearLayout
+            android:id="@+id/product2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_weight="1"
+            android:layout_marginRight="40dp"
+            android:padding="5dp"
+            android:background="@drawable/shape_rect02">
+            <ImageView
+                android:id="@+id/image2"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/cheese" ></ImageView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Product 2"
+                android:textColor="@color/black"
+                android:textAlignment="center"/>
+            <Button
+                android:id="@+id/addBtn2"
+                style="@style/Widget.AppCompat.Button.Colored"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/promoDescriptionTv"
+                android:text="Add"
+                android:textColor="@color/white"/>
+        </LinearLayout>
+
+        <!-- Product 3 -->
+        <LinearLayout
+            android:id="@+id/product3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_weight="1"
+            android:padding="5dp"
+            android:background="@drawable/shape_rect02">
+            <ImageView
+                android:id="@+id/image3"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:background="@drawable/milk"></ImageView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Product 3"
+                android:textColor="@color/black"
+                android:textAlignment="center"/>
+            <Button
+                android:id="@+id/addBtn3"
+                style="@style/Widget.AppCompat.Button.Colored"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/promoDescriptionTv"
+                android:text="Add "
+                android:textColor="@color/white"/>
+        </LinearLayout>
+        </LinearLayout>
+        <RelativeLayout
+            android:id="@+id/pricesLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp">
+            <RelativeLayout
+                android:id="@+id/promoRl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/shape_rect02"
+                android:padding="5dp">
+                <TextView
+                    android:id="@+id/promoLabelTv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:padding="5dp"
+                    android:text="Promotion Code"
+                    android:textColor="@color/design_default_color_primary"
+                    android:textSize="16sp"
+                    android:textStyle="bold"/>
+
+                <EditText
+                    android:id="@+id/promoCodeEt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/promoLabelTv"
+                    android:layout_marginEnd="5dp"
+                    android:layout_toStartOf="@id/validateBtn"
+                    android:hint="Promo Code"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/Gray01"
+                    android:textSize="14sp"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+                <com.google.android.material.floatingactionbutton.FloatingActionButton
+                    android:id="@+id/validateBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/promoLabelTv"
+                    android:layout_alignParentEnd="true"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/ic_send_primary"
+                    android:tint="@color/white"
+                    app:fabSize="mini"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <TextView
+                    android:id="@+id/promoDescriptionTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/promoCodeEt"
+                    android:hint="Promo Code Description"
+                    android:padding="10dp"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/Gray01"
+                    android:textSize="14sp"/>
+                <Button
+                    android:id="@+id/applyBtn"
+                    style="@style/Widget.AppCompat.Button.Colored"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/promoDescriptionTv"
+                    android:text="Apply"
+                    android:textColor="@color/white"/>
+
+                </RelativeLayout>
+            <TextView
+                android:id="@+id/sTotalLabelTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:layout_below="@id/promoRl"
+                android:text="Sub Total:"
+                android:textStyle="bold"
+                android:textColor="@color/black"/>
+            <TextView
+                android:id="@+id/sTotalTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:layout_below="@id/promoRl"
+                android:text="RS 100"
+                android:textStyle="bold"
+                android:layout_alignParentEnd="true"
+                android:textColor="@color/black"/>
+            <TextView
+                android:id="@+id/discountLabelTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/sTotalLabelTv"
+                android:padding="5dp"
+                android:text="Discount"
+                android:textColor="@color/black"
+                android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/discountTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/discountLabelTv"
+                android:layout_alignParentEnd="true"
+                android:padding="5dp"
+                android:text="Rs 20"
+                android:textColor="@color/black"
+                android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/dFeeLabelTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:text="Delivery Fee:"
+                android:layout_below="@id/discountLabelTv"
+                android:textColor="@color/black"
+            android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/dFeeTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:text="Rs 120"
+                android:layout_below="@id/sTotalLabelTv"
+                android:layout_alignParentEnd="true"
+                android:textColor="@color/black"
+            android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/totalLabelTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:text="Total Price:"
+                android:layout_below="@id/dFeeLabelTv"
+                android:textColor="@color/black"
+            android:textStyle="bold"/>
+            <TextView
+                android:id="@+id/totalTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:padding="5dp"
+                android:text="Rs 220"
+                android:layout_below="@id/dFeeLabelTv"
+                android:layout_alignParentEnd="true"
+                android:textColor="@color/black"
+            android:textStyle="bold"/>
+        </RelativeLayout>
+        <Button
+            android:id="@+id/checkoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/design_default_color_primary"
+            android:padding="15dp"
+            android:text="Confirm Order"
+            android:textColor="@color/white"/>
+
+
+
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

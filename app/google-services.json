@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "878843860481",
+    "firebase_url": "https://groceryshop-e194a-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "groceryshop-e194a",
+    "storage_bucket": "groceryshop-e194a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878843860481:android:0032a54f18bcc1e21b5200",
+        "android_client_info": {
+          "package_name": "com.example.groceryshop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "878843860481-kt4419pnfm3dm5to4gfg7dhj894gj6uk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtmXEHTxnb2Qn1JDlYuwFT8geb6SbhFQQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "878843860481-kt4419pnfm3dm5to4gfg7dhj894gj6uk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
